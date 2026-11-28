@@ -4,7 +4,7 @@ At the end of a study date (11/22/26), I cooled down by working through a few ex
 
   Check whether it is true in general that $\left[\sum_{i=1}^{n} x_i\right]^2 = \sum{i=1}^{n} x_i^2$. (*Hint:* try $n = 2$.)
 
-I interpreted this as a prompt to write a mathematical proof. I then spent time drafting a truth tables to help me review the proof by cases strategy...which landed me far from any sort of clear understanding. 
+I interpreted this as a prompt to write a mathematical proof. I then spent time drafting truth tables to help me review the proof by cases strategy...which landed me far from any sort of clear understanding. 
 
 With the powers of free LLM tokens and math forums, I will find closure. Yet, I must move on. 
 
