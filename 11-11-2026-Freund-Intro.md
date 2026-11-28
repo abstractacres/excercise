@@ -13,6 +13,6 @@ My intention is to work out the end-of-chapter exercises by hand. And discuss th
 
 I will link 🔗 future related logs here:
 
-![Review of Freund Ch1 Intro Exercises](11-27-2026-Freund-Intro.md)
+[Review of Freund Ch1 Intro Exercises](11-27-2026-Freund-Intro.md)
 
 
