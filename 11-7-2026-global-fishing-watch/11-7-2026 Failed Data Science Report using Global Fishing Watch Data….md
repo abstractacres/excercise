@@ -3,9 +3,11 @@
 🚧 under construction 🚧  
   
 I'm sitting on a suitcase waiting at a bus stop. This is the first markdown file I created in GitHub on my mobile device.   
-![Image](Attachments/8A807970-DA8C-4F2C-99AA-F44963E694C6.jpeg)  
+
+<img src="Attachments/8A807970-DA8C-4F2C-99AA-F44963E694C6.jpeg" alt="Sun shining through tall grass" width="400"/>
+
   
-4 or 5 years ago I started GitHub hosted static jekyll-site to home my "MIT Makers portfolio” level projects. I post less than once in a blue moon. Almost 3 years ago, I was gifted a Raspberry Pi Pico W with the goal of turning it into an automated irrigation system. Only in the last week I finally downloaded firmware onto it. I can't waste time like this. This rate leads to death. Driving too slow is lethal.   
+4 or 5 years ago I started a GitHub hosted static jekyll-site to home my "MIT Makers portfolio” level projects. I post less than once in a blue moon. Almost 3 years ago, I was gifted a Raspberry Pi Pico W with the goal of turning it into an automated irrigation system. Only in the last week I finally downloaded firmware onto it. I can't waste time like this. This rate leads to death. Driving too slow is lethal.   
   
 End of Fall 2025, winter, I rushed to submit my analysis of AIS signal gap data collected by the Global Fishing Watch to earn 45/75 points.    
   
